@@ -7,7 +7,7 @@ if late <= 0:
     print("No fine: Thank you for returning the book on time!")
 
 else:
-    fine = late * 200
+    fine = late * 20
 
     if fine > 500:
         fine = 500
